@@ -15,3 +15,16 @@
 15.Ctrl＋Alt＋V 可以引入变量。例如把括号内的SQL赋成一个变量
 16.Ctrl＋Alt＋T可以把代码包在一块内，例如try/catch
 17.Alt＋Up and Alt＋Down可在方法间快速移动
+
+
+IED配置信息-创建工程
+Android Studio Project
+Android Studio Module
+打印log 生成Tag logt
+打印log logm logd loge
+快捷键 代码提示Ctrl+Alt+Space(空格键)
+代码移动选中代码
+代码上下移动
+复制当前行到小一行 Ctrl+D
+剪切 Ctrl+X
+删除 Ctrl+Y
